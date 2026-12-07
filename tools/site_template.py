@@ -11,6 +11,7 @@ NAV_ITEMS = [
     ("/about/", "About"),
     ("/how-it-works/", "How It Works"),
     ("/services/", "Services"),
+    ("/career-guidance/", "Career Guidance"),
     ("/learning-hub/", "Learning Hub"),
     ("/free-tools/", "Free Tools"),
     ("/opportunities/", "Opportunities"),

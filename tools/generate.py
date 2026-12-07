@@ -18,6 +18,7 @@ from site_template import page, SITE_URL  # noqa: E402
 import business_pages as biz  # noqa: E402
 import free_tools_pages as ft  # noqa: E402
 import employer_pages as emp  # noqa: E402
+import career_guidance_pages as cg  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -41,6 +42,7 @@ WHATSAPP_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentCol
 
 FT = ft.build(ICON, WHATSAPP_SVG)
 EMP = emp.build(WHATSAPP_SVG)
+CG = cg.build(WHATSAPP_SVG)
 
 # ============================================================== HOME
 home_body = f'''<!-- HERO -->
@@ -1261,6 +1263,15 @@ PAGES = [
     ("contact/index.html", "Contact | Flow Corner",
      "Book a free 15-minute discovery call or message Lucy Mukhethwa on WhatsApp.",
      "/contact/", contact_body, ""),
+    ("career-guidance/index.html", "Career Guidance | Flow Corner",
+     "Free, practical career guidance for South Africans choosing a path, starting out or changing direction.",
+     "/career-guidance/", CG["hub"], ""),
+    ("career-guidance/after-matric/index.html", "After Matric: Results, APS, Universities & Bursaries | Flow Corner",
+     "Matric results dates, a free APS calculator, university and TVET college links by province, 2027 bursaries and what to do if your results disappointed you.",
+     "/career-guidance/", CG["after_matric"], '<script src="/assets/career-guidance.js" defer></script>\n'),
+    ("career-guidance/find-a-job/index.html", "Find a Job: First Job or Next One | Flow Corner Career Guidance",
+     "Start with what you have, get your CV ready with free tools, and apply on the careers pages of major South African employers.",
+     "/career-guidance/", CG["find_a_job"], ""),
     ("learning-hub/index.html", "Learning Hub | Flow Corner",
      "Free AI guides, South African job resources, an instant CV check, and personal guidance in one place.",
      "/learning-hub/", hub_body, ""),
