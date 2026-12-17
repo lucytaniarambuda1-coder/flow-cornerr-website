@@ -1,0 +1,7 @@
+{
+  "baseURL": "https://flowcorner.co.za",
+  "headerSelector": "body > nav, body > .mobile-brand, body > .hamburger",
+  "formPages": ["/learning-hub/free-assessment/", "/learning-hub/job-readiness/", "/for-business/hire/", "/contact/"],
+  "clientForms": [{ "form": "jrForm", "success": "#jrResults.visible" }],
+  "ignorePages": ["^/admin"]
+}

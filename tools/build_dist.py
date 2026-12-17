@@ -13,7 +13,7 @@ import shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
 EXCLUDE = {".git", ".github", "tools", "dist", "netlify", "src", "node_modules", ".DS_Store",
-           "netlify.toml", "package.json", "package-lock.json", "README.md", ".gitignore"}
+           "netlify.toml", "e2e", "verify-live.sh", "package.json", "package-lock.json", "README.md", ".gitignore"}
 
 if os.path.isdir(DIST):
     shutil.rmtree(DIST)
